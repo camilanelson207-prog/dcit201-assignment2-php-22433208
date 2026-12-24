@@ -29,6 +29,11 @@ class StudentRecord
         $this->scores[$courseCode] = $score;
         return true;
     }
+
+    public function getName(): string
+    {
+        return $this->name;
+    }
     public function getScore( string $courseCode) : ?float {
         return $this->scores[$courseCode] ?? null;
     }
