@@ -39,3 +39,9 @@ echo $markdown->export($rows) . PHP_EOL;
 
 echo "Saved: " .saveReport($csv, $rows, "Quiz 3 Scores") . PHP_EOL;
 echo "Saved: " .saveReport($markdown, $rows, "Quiz 3 Scores") . PHP_EOL;
+
+try {
+    new ReportExporter("Quiz 3 Scores", "2026-12-15");
+} catch (Error $e) {
+    echo $e->getMessage() . PHP_EOL;
+}
