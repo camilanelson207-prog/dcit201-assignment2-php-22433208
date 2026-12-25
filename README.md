@@ -150,3 +150,6 @@ My interface is Exportable. It has getFileExtension, saveReport() and export(). 
 My abstract class is ReportExporter. It has the title and the date and provides the code for export() and the footer. Due to it being an abstract class, it can't be instantiated. It contains finished methods and abstract methods.
 
 My trait is Timestampable. It provides the stamp() to any class that needs to use it. It has finished methods
+
+## Use of AI tools
+I used Claude AI to help me identify errors in my code for questions 2 and 3
