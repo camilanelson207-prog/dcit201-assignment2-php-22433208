@@ -8,7 +8,7 @@ declare(strict_types=1);
 require_once  __DIR__ . '/PaymentMethod.php';
 class CardPayment implements PaymentMethod
 {
-    public function __construct(string $cardNumber){}
+    public function __construct(private string $cardNumber){}
 
     public function getName(): string
     {
