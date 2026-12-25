@@ -27,4 +27,4 @@ echo "30% Discount for phone: " . $phone->getSummary() . PHP_EOL;
 
 echo "Is smartphone a product? " . ($phone instanceof  Product ? "Yes" : "No") . PHP_EOL;
 echo "Parent of Smart Phone: " . get_parent_class($phone) . PHP_EOL;
-
+echo "Parent of Electronic Item: " . get_parent_class($iron) . PHP_EOL;
